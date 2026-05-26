@@ -1,2 +1,2 @@
-# wheather-forecast
+# weather-forecast
 A machine learning project 
